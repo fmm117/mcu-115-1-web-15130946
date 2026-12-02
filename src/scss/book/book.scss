@@ -35,3 +35,12 @@ main.wrapper > div[id] {
     scroll-behavior: auto;
   }
 }
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+main.wrapper {
+  overflow-wrap: anywhere;
+}
